@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 1</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <section id="group-members">
+        <h1 class="questions">DYNAMIC WEBSITES & APPLICATIONS</h1>
+        <h3>Assignment 1</h3>
+        <p><span style="font-weight: bold;">Lecturer:</span> Doron Williams</p>
+        <h2>Group Members</h2>
+        <p>Tamara Treasure</p>
+        <p>Dwight Thorpe</p>
+        <p>Patrick Tate</p>
+        <p>Roshaine Wilson</p>
+    </section>
+
+    <!-- Question 1 -->
+    <section class="sections">
+        <h2 class="questions">Question 1</h2>
+        <div class="questions-task">
+            <p>> Create two variables, x and y, and store the values 5 and 10 in them.</p>
+            <p>> Add these two numbers together.</p>
+            <p>> Display the result inside the p element with the ID demo.</p>
+            <p>Answer</p>
+        </div>
+        <div class="task">
+            <p id="demo"></p>
+        </div>
+    </section>
+
+    <!-- Question 2 -->
+    <section class="sections">
+        <h2 class="questions">Question 2</h2>
+        <div class="questions-task">
+            <p>> Prompt the user for their first name, last name, and age</p>
+            <p>> Declare three variables (firstName, lastName, and age) on a single line.</p>
+            <p>> Use prompt() to ask the user for their first name, last name, and age.</p>
+            <p>> Display the collected values in an alert box.</p>
+        </div>
+        <div class="task">
+            <button onclick="runQuestion2()">Run Question 2</button>
+        </div>
+    </section>
+
+    <!-- Question 3 -->
+    <section class="sections">
+        <h2 class="questions">Question 3</h2>
+        <div class="questions-task">
+            <p>> Add a red border to all &lt;textarea&gt; and &lt;p&gt; elements when a button is clicked.</p>
+        </div>
+        <div class="task" id="question3-container">
+            <textarea>HTML & CSS gives us structure and style</textarea>
+            <textarea>JavaScript brings our webpage to life!!</textarea>
+            <p>jQuery</p>
+            <p>JavaScript</p>
+            <button id="button1">Click to check the effect</button>
+        </div>
+    </section>
+
+    <!-- Question 4 -->
+    <section class="sections">
+        <h2 class="questions">Question 4</h2>
+        <div class="questions-task">
+            <p>> Create a paragraph and append text using Template Literals</p>
+            <p>> Create a new paragraph (&lt;p&gt; element).</p>
+            <p>> Use Template Literals (backticks ` `) to set the paragraph’s text.</p>
+            <p>> Append the paragraph to the body of the page.</p>
+        </div>
+        <div class="task" id="question_4">
+            <button onclick="runQuestion4()">Run Question 4</button>
+        </div>
+    </section>
+
+    <!-- Question 5 -->
+    <section class="sections">
+        <h2 class="questions">Question 5</h2>
+        <div class="questions-task">
+            <p>> Change the font color and background color of a specific paragraph when clicked</p>
+            <p>> Add a click event to the paragraph with the ID targetparagraph.</p>
+            <p>> When clicked, change its text color and background color.</p>
+        </div>
+        <div class="task">
+            <p>PHP</p>
+            <p>Java</p>
+            <p id="targetparagraph">Python</p>
+        </div>
+    </section>
+
+    <!-- Question 6 -->
+    <section class="sections">
+        <h2 class="questions">Question 6</h2>
+        <div class="questions-task">
+            <p>> Change the background color of &lt;div&gt; elements that contain "tutorial"</p>
+            <p>> Add a class name to the &lt;div&gt; elements that contain the word "tutorial".</p>
+            <p>> Use JavaScript to find these elements and change their background color to yellow when a button is
+                clicked.</p>
+        </div>
+        <div class="task">
+            <div class="tutorial">
+                <p>PHP</p>
+            </div>
+            <div>
+                <p>Java</p>
+            </div>
+            <div class="tutorial">
+                <p>Python</p>
+            </div>
+            <button id="btn1">Click to see the effect</button>
+        </div>
+    </section>
+
+    <!-- Question 7 -->
+    <section class="sections">
+        <h2 class="questions">Question 7</h2>
+        <div class="questions-task">
+            <p>> Display a message based on the user’s selection from a dropdown</p>
+            <p>> Create a dropdown (&lt;select&gt; element) with a few options.</p>
+            <p>> When the user selects an option, display a message using an if..else or switch statement.</p>
+        </div>
+        <div class="task">
+            <select id="language-select">
+                <option value="">--Please choose an option--</option>
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+            </select>
+            <p id="language-message"></p>
+        </div>
+    </section>
+
+    <!-- Question 8 -->
+    <section class="sections">
+        <h2 class="questions">Question 8</h2>
+        <div class="questions-task">
+            <p>> Change an image's src attribute</p>
+            <p>> Find an image element with an id of "image".</p>
+            <p>> Change its src attribute to "mountain.jpg" when the page loads.</p>
+        </div>
+        <div class="task">
+            <img id="image" src="smiley.gif" alt="Picture of smile emoji">
+        </div>
+    </section>
+
+    <!-- Question 9 -->
+    <section class="sections">
+        <h2 class="questions">Question 9</h2>
+        <div class="questions-task">
+            <p>> Retrieve and display the style properties of the document</p>
+            <p>> Write a function that finds the &lt;style&gt; element in the document.</p>
+            <p>> Extract its contents and display them inside the &lt;p&gt; element with the ID demo.</p>
+        </div>
+        <div class="task">
+            <p>Click the button to display the style properties of this document.</p>
+            <button onclick="myFunction()">Try it</button>
+            <p id="demo2"></p>
+        </div>
+    </section>
+
+    <!-- Question 10 -->
+    <section class="sections">
+        <h2 class="questions">Question 10</h2>
+        <div class="questions-task">
+            <p>> Change the text color of any paragraph when the mouse hovers over it</p>
+            <p>> Find all &lt;p&gt; elements in the document.</p>
+            <p>> Change the text color to red when the mouse is over any paragraph.</p>
+        </div>
+        <div class="task" id="question_10">
+            <p>jQuery Exercises, Practice and Solution.</p>
+            <p>Ajax Tutorial</p>
+        </div>
+    </section>
+
+    <!-- Question 11 -->
+    <section class="sections">
+        <h2 class="questions">Question 11</h2>
+        <div class="questions-task">
+            <p>> Change font weight and color when the mouse enters and leaves</p>
+            <p>> When the mouse enters a paragraph, change its font to bold and color to blue.</p>
+            <p>> When the mouse leaves, reset it to normal and black.</p>
+        </div>
+        <div class="task" id="question_11">
+            <p>Move the mouse over this and next paragraph.</p>
+            <p>Web development tutorials</p>
+        </div>
+    </section>
+
+    <!-- Question 12 -->
+    <section class="sections">
+        <h2 class="questions">Question 12</h2>
+        <div class="questions-task">
+            <p>> Remove a paragraph when a button is clicked</p>
+            <p>> Define a function that removes the paragraph with the ID "demo" when the button is clicked.</p>
+        </div>
+        <div class="task">
+            <p id="demo12">Click the button, and this paragraph will be removed from the DOM.</p>
+            <button onclick="myFunction12()">Remove paragraph</button>
+        </div>
+    </section>
+
+    <!-- Question 13 -->
+    <section class="sections">
+        <h2 class="questions">Question 13</h2>
+        <div class="questions-task">
+            <p>> Display the last item of an array inside a paragraph</p>
+            <p>> Create an array with some fruit names.</p>
+            <p>> Get the last item from the array.</p>
+            <p>> Display it inside the &lt;p&gt; element with the ID "demo".</p>
+        </div>
+        <div class="task">
+            <p>JavaScript array elements are accessed using numeric indexes (starting from 0).</p>
+            <p id="demo13"></p>
+        </div>
+    </section>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

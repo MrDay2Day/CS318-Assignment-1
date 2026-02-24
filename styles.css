@@ -1,0 +1,47 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap'); */
+
+body {
+    font-family: 'Apotos', monospace;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+
+#group-members, .sections {
+    width: 100%;
+    background-color: #ffffff;
+    margin: 40px auto;
+    padding-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+}
+
+#group-members h2, #group-members h3,  .questions {
+    text-align: center;
+    color: #2c3e50;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin: 30px;
+    margin-bottom: 20px;
+}
+
+#group-members p {
+    margin: 5px 0;
+    text-align: center;
+    font-size: 1.2em;
+    color: #555;
+    font-weight: 300;
+}
+
+.questions-task{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.task {
+    border: #555 solid 1px;
+    margin: 10px;
+    padding: 5px;
+}
